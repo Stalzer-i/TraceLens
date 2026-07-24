@@ -13,6 +13,18 @@ mvn spring-boot:run
 
 Then open http://localhost:8080/api/ping, you should see `{"status":"ok"}`.
 
+## Run the frontend
+
+Needs Node 18+.
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:5173 (the backend must be running too).
+
 ## Endpoints
 
 | Method | Path | What it does |
