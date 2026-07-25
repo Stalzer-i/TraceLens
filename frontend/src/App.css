@@ -66,3 +66,26 @@ pre {
 .error {
   color: #b00020;
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+td, th {
+  text-align: left;
+  padding: 6px;
+  border-bottom: 1px solid #eee;
+}
+
+.found {
+  color: #1a7f37;
+  font-weight: bold;
+}
+
+.muted {
+  color: #777;
+  font-size: 13px;
+}

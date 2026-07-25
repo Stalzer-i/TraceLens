@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.tracelens.service.IpLookupService;
 import com.tracelens.service.LinkScanService;
+import com.tracelens.service.UsernameSearchService;
 
 @RestController
 @RequestMapping("/api/osint")
@@ -16,10 +17,13 @@ public class OsintController {
 
     private final IpLookupService ipLookupService;
     private final LinkScanService linkScanService;
+    private final UsernameSearchService usernameSearchService;
 
-    public OsintController(IpLookupService ipLookupService, LinkScanService linkScanService) {
+    public OsintController(IpLookupService ipLookupService, LinkScanService linkScanService,
+                           UsernameSearchService usernameSearchService) {
         this.ipLookupService = ipLookupService;
         this.linkScanService = linkScanService;
+        this.usernameSearchService = usernameSearchService;
     }
 
     @GetMapping("/ip")
@@ -30,5 +34,10 @@ public class OsintController {
     @GetMapping("/links")
     public Map<String, Object> links(@RequestParam String url) {
         return linkScanService.scan(url);
+    }
+
+    @GetMapping("/username")
+    public Map<String, Object> username(@RequestParam String name) {
+        return usernameSearchService.search(name);
     }
 }

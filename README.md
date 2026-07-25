@@ -32,3 +32,4 @@ Open http://localhost:5173 (the backend must be running too).
 | GET | `/api/ping` | health check |
 | GET | `/api/osint/ip?ip=8.8.8.8` | country, city, ISP of an IP |
 | GET | `/api/osint/links?url=https://example.com` | links on a page and subdomains found |
+| GET | `/api/osint/username?name=torvalds` | checks 6 sites for the username, in parallel |
