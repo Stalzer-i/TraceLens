@@ -1,0 +1,14 @@
+# backend
+backend/target/
+*.class
+.idea/
+*.iml
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# local stuff
+.env
+.DS_Store
